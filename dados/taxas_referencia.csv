@@ -20,8 +20,9 @@ codigo_serie;modalidade;mes_referencia;taxa_aa
 20741;Cheque especial;2026-05;137.25
 20741;Cheque especial;2026-06;139.95
 20741;Cheque especial;2026-07;137.62
-20741;Cheque especial;2026-08;136.34
-20741;Cheque especial;2026-09;139.02
+20741;Cheque especial;2026-08;136.27
+20741;Cheque especial;2026-09;138.65
+20741;Cheque especial;2026-10;136.14
 20742;Crédito pessoal não consignado;2024-11;99.33
 20742;Crédito pessoal não consignado;2024-12;103.35
 20742;Crédito pessoal não consignado;2025-01;99.89
@@ -45,6 +46,7 @@ codigo_serie;modalidade;mes_referencia;taxa_aa
 20742;Crédito pessoal não consignado;2026-07;110.97
 20742;Crédito pessoal não consignado;2026-08;110.37
 20742;Crédito pessoal não consignado;2026-09;110.94
+20742;Crédito pessoal não consignado;2026-10;113.76
 22022;Cartão de crédito rotativo;2024-11;445.90
 22022;Cartão de crédito rotativo;2024-12;451.60
 22022;Cartão de crédito rotativo;2025-01;450.74
@@ -67,4 +69,5 @@ codigo_serie;modalidade;mes_referencia;taxa_aa
 22022;Cartão de crédito rotativo;2026-06;447.39
 22022;Cartão de crédito rotativo;2026-07;436.10
 22022;Cartão de crédito rotativo;2026-08;444.89
-22022;Cartão de crédito rotativo;2026-09;451.71
+22022;Cartão de crédito rotativo;2026-09;451.57
+22022;Cartão de crédito rotativo;2026-10;445.99

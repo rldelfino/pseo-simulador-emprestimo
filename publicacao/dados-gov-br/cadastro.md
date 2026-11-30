@@ -26,4 +26,4 @@ Campos para copiar ("Cadastrar conjunto de dados"). Os recursos entram por link,
   - Data package: https://emprestimo.datalabglobal.com/dados/datapackage-taxas-referencia-bcb.json
 - **Fonte original:** https://dadosabertos.bcb.gov.br/
 
-Dados do Banco Central até setembro de 2026.
+Dados do Banco Central até outubro de 2026.

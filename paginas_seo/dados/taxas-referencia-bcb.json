@@ -171,7 +171,7 @@
   "codigo_serie": 20741,
   "modalidade": "Cheque especial",
   "mes_referencia": "2026-08",
-  "taxa_aa_pct": "136.34",
+  "taxa_aa_pct": "136.27",
   "taxa_am_equivalente_pct": "7.43",
   "fonte_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20741/dados?formato=json"
  },
@@ -179,8 +179,16 @@
   "codigo_serie": 20741,
   "modalidade": "Cheque especial",
   "mes_referencia": "2026-09",
-  "taxa_aa_pct": "139.02",
-  "taxa_am_equivalente_pct": "7.53",
+  "taxa_aa_pct": "138.65",
+  "taxa_am_equivalente_pct": "7.52",
+  "fonte_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20741/dados?formato=json"
+ },
+ {
+  "codigo_serie": 20741,
+  "modalidade": "Cheque especial",
+  "mes_referencia": "2026-10",
+  "taxa_aa_pct": "136.14",
+  "taxa_am_equivalente_pct": "7.42",
   "fonte_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20741/dados?formato=json"
  },
  {
@@ -368,6 +376,14 @@
   "fonte_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20742/dados?formato=json"
  },
  {
+  "codigo_serie": 20742,
+  "modalidade": "Crédito pessoal não consignado",
+  "mes_referencia": "2026-10",
+  "taxa_aa_pct": "113.76",
+  "taxa_am_equivalente_pct": "6.54",
+  "fonte_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20742/dados?formato=json"
+ },
+ {
   "codigo_serie": 22022,
   "modalidade": "Cartão de crédito rotativo",
   "mes_referencia": "2024-11",
@@ -547,8 +563,16 @@
   "codigo_serie": 22022,
   "modalidade": "Cartão de crédito rotativo",
   "mes_referencia": "2026-09",
-  "taxa_aa_pct": "451.71",
+  "taxa_aa_pct": "451.57",
   "taxa_am_equivalente_pct": "15.29",
+  "fonte_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.22022/dados?formato=json"
+ },
+ {
+  "codigo_serie": 22022,
+  "modalidade": "Cartão de crédito rotativo",
+  "mes_referencia": "2026-10",
+  "taxa_aa_pct": "445.99",
+  "taxa_am_equivalente_pct": "15.19",
   "fonte_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.22022/dados?formato=json"
  }
 ]
