@@ -36,7 +36,7 @@ LAYOUT = """<!doctype html>
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css?v=@@CSSV@@">
 <link rel="alternate" type="application/atom+xml" title="Empréstimo pessoal com crédito do cartão — Datalab Global" href="/feed.xml">
-@@JSONLD@@<script defer src="https://cloud.umami.is/script.js" data-website-id="@@UMAMI_ID@@"></script>
+@@JSONLD@@<script defer src="https://cloud.umami.is/script.js" data-website-id="@@UMAMI_ID@@" data-domains="@@UMAMI_HOST@@"></script>
 </head>
 <body>
 <a href="#conteudo" class="skip">Ir para o conteúdo</a>

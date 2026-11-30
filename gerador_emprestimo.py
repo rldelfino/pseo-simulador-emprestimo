@@ -498,7 +498,7 @@ def gerar_site(saida=SAIDA_PADRAO, hoje=None, manifesto=None):
             shutil.copyfile(os.path.join(SAIDA_PADRAO, nome), os.path.join(saida, nome))
     shutil.copyfile(os.path.join(AQUI, "src", "estilo.css"), os.path.join(saida, "styles.css"))
     valores = {
-        "DOMINIO": DOMINIO, "HUB": HUB, "UMAMI_ID": UMAMI_ID, "RAZAO": RAZAO_SOCIAL, "CNPJ": CNPJ, "EMAIL": EMAIL, "LOGO": layout.LOGO,
+        "DOMINIO": DOMINIO, "HUB": HUB, "UMAMI_ID": UMAMI_ID, "UMAMI_HOST": DOMINIO.split("//", 1)[1],"RAZAO": RAZAO_SOCIAL, "CNPJ": CNPJ, "EMAIL": EMAIL, "LOGO": layout.LOGO,
         "ATUALIZADO": atualizado, "CSSV": versao_css(), "ICONV": versao_icones(), "OGV": versao_og_image(), "NAV": _nav_desktop(), "NAVMOBILE": _nav_celular(),
         "FOOT_ENTENDA": _lista_rodape(ENTENDA), "FOOT_LEGAL": _lista_rodape(LEGAL), "FOOT_OUTROS": _lista_outros(),
         "FOOT_TRANSP": _lista_rodape(TRANSPARENCIA, '<li><a class="inline-flex min-h-11 items-center hover:text-white md:min-h-8" href="/feed.xml">Feed Atom</a></li>'),

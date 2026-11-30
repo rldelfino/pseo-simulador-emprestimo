@@ -153,3 +153,11 @@ def test_js_com_versao_no_endereco_tem_cache_imutavel():
     for nome in ("calculo.js", "simulador.js", "menu.js"):
         trecho = g.HEADERS.split("/" + nome)[1].split("\n\n")[0]
         assert "immutable" in trecho, nome
+
+
+def test_umami_so_conta_no_endereco_real(site):
+    import os
+    paginas = [n for n in os.listdir(site) if n.endswith(".html") and "cloud.umami.is/script.js" in ler(site, n)]
+    assert "index.html" in paginas
+    for n in paginas:
+        assert 'data-domains="emprestimo.datalabglobal.com"' in ler(site, n), n
