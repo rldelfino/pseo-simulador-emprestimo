@@ -24,3 +24,11 @@
 - [Sobre a Datalab Global e este simulador](https://emprestimo.datalabglobal.com/sobre)
 - [Dados abertos: empréstimo com crédito do cartão e taxas do Banco Central](https://emprestimo.datalabglobal.com/dados-abertos)
 - [Atualizações do simulador de empréstimo pessoal com crédito do cartão](https://emprestimo.datalabglobal.com/atualizacoes)
+
+## Outros simuladores e a Datalab Global
+- [Financiamento imobiliário](https://simulador.datalabglobal.com/)
+- [Financiamento de veículos](https://veiculos.datalabglobal.com/)
+- [Crédito com imóvel em garantia (Home Equity)](https://homeequity.datalabglobal.com/)
+- [Crédito com veículo em garantia (Auto Equity)](https://autoequity.datalabglobal.com/)
+- [Empréstimo para Condomínios](https://condominio.datalabglobal.com/)
+- [Datalab Global](https://www.datalabglobal.com/)
