@@ -1,5 +1,4 @@
 codigo_serie,modalidade,mes_referencia,taxa_aa_pct,taxa_am_equivalente_pct,fonte_url
-20741,Cheque especial,2024-11,138.16,7.50,https://api.bcb.gov.br/dados/serie/bcdata.sgs.20741/dados?formato=json
 20741,Cheque especial,2024-12,134.83,7.37,https://api.bcb.gov.br/dados/serie/bcdata.sgs.20741/dados?formato=json
 20741,Cheque especial,2025-01,135.54,7.40,https://api.bcb.gov.br/dados/serie/bcdata.sgs.20741/dados?formato=json
 20741,Cheque especial,2025-02,142.18,7.65,https://api.bcb.gov.br/dados/serie/bcdata.sgs.20741/dados?formato=json
@@ -23,7 +22,6 @@ codigo_serie,modalidade,mes_referencia,taxa_aa_pct,taxa_am_equivalente_pct,fonte
 20741,Cheque especial,2026-08,136.27,7.43,https://api.bcb.gov.br/dados/serie/bcdata.sgs.20741/dados?formato=json
 20741,Cheque especial,2026-09,138.65,7.52,https://api.bcb.gov.br/dados/serie/bcdata.sgs.20741/dados?formato=json
 20741,Cheque especial,2026-10,136.14,7.42,https://api.bcb.gov.br/dados/serie/bcdata.sgs.20741/dados?formato=json
-20742,Crédito pessoal não consignado,2024-11,99.33,5.92,https://api.bcb.gov.br/dados/serie/bcdata.sgs.20742/dados?formato=json
 20742,Crédito pessoal não consignado,2024-12,103.35,6.09,https://api.bcb.gov.br/dados/serie/bcdata.sgs.20742/dados?formato=json
 20742,Crédito pessoal não consignado,2025-01,99.89,5.94,https://api.bcb.gov.br/dados/serie/bcdata.sgs.20742/dados?formato=json
 20742,Crédito pessoal não consignado,2025-02,106.35,6.22,https://api.bcb.gov.br/dados/serie/bcdata.sgs.20742/dados?formato=json
@@ -47,7 +45,6 @@ codigo_serie,modalidade,mes_referencia,taxa_aa_pct,taxa_am_equivalente_pct,fonte
 20742,Crédito pessoal não consignado,2026-08,110.37,6.39,https://api.bcb.gov.br/dados/serie/bcdata.sgs.20742/dados?formato=json
 20742,Crédito pessoal não consignado,2026-09,110.94,6.42,https://api.bcb.gov.br/dados/serie/bcdata.sgs.20742/dados?formato=json
 20742,Crédito pessoal não consignado,2026-10,113.76,6.54,https://api.bcb.gov.br/dados/serie/bcdata.sgs.20742/dados?formato=json
-22022,Cartão de crédito rotativo,2024-11,445.90,15.19,https://api.bcb.gov.br/dados/serie/bcdata.sgs.22022/dados?formato=json
 22022,Cartão de crédito rotativo,2024-12,451.60,15.29,https://api.bcb.gov.br/dados/serie/bcdata.sgs.22022/dados?formato=json
 22022,Cartão de crédito rotativo,2025-01,450.74,15.28,https://api.bcb.gov.br/dados/serie/bcdata.sgs.22022/dados?formato=json
 22022,Cartão de crédito rotativo,2025-02,455.66,15.36,https://api.bcb.gov.br/dados/serie/bcdata.sgs.22022/dados?formato=json
