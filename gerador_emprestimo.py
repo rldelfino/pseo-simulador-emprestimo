@@ -92,6 +92,10 @@ HEADERS = """/*
 
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
+
+# Cópia no endereço padrão do Cloudflare (*.pages.dev) fica fora dos buscadores; o endereço oficial não muda.
+https://:projeto.pages.dev/*
+  X-Robots-Tag: noindex
 """
 
 CALCULO_JS = """/* GERADO por gerador_emprestimo.py a partir de dados/emprestimo-cartao-tabela-esperada.json. Não edite à mão.
