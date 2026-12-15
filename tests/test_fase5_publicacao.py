@@ -175,6 +175,7 @@ def test_pacote_de_publicacao_sem_segredos(site, tmp_path):
         assert meta["licenses"] == [{"name": lic}] and meta["id"].startswith("rodolfodelfino/")
         assert (saida / "kaggle" / nome / (nome + ".csv")).exists() and (saida / "huggingface" / nome / (nome + ".csv")).exists()
         card = (saida / "huggingface" / nome / "README.md").read_text(encoding="utf-8")
+        assert "https://emprestimo.datalabglobal.com/dados-abertos" in card, nome  # a ficha leva ao site
         assert card.startswith("---\nlicense: " + ("cc-by-4.0" if lic == "CC-BY-4.0" else "odbl"))
     for nome in ("emprestimo-cartao-tabela-10", "taxas-referencia-bcb"):
         meta = json.loads((saida / "kaggle" / nome / "dataset-metadata.json").read_text(encoding="utf-8"))
