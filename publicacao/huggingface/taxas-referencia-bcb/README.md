@@ -32,3 +32,5 @@ Taxa média de juros das novas operações de crédito com recursos livres, pess
 Contém informações do Banco Central do Brasil, disponibilizadas por ele sob a licença ODbL 1.0 (https://opendatacommons.org/licenses/odbl/1-0/). Esta base derivada também é licenciada sob ODbL 1.0: você pode copiar, distribuir e adaptar, citando a fonte e mantendo a mesma licença.
 
 Fonte: Banco Central do Brasil — SGS (dados abertos, ODbL) (https://dadosabertos.bcb.gov.br/).
+
+Página do conjunto, com os arquivos atualizados: https://emprestimo.datalabglobal.com/dados-abertos

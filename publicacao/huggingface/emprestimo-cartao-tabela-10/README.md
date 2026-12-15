@@ -34,3 +34,5 @@ Condições do empréstimo pessoal com crédito do cartão (o limite do cartão 
 Licença CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt-br): você pode copiar, distribuir e adaptar, citando Datalab Global (https://emprestimo.datalabglobal.com/dados-abertos).
 
 Fonte: Parceiro do empréstimo com crédito do cartão (correspondente bancário) — Tabela 10, conferida pela API de simulação (https://emprestimo.datalabglobal.com/metodologia).
+
+Página do conjunto, com os arquivos atualizados: https://emprestimo.datalabglobal.com/dados-abertos
