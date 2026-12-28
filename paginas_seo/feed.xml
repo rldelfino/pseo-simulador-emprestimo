@@ -5,8 +5,15 @@
   <link href="https://emprestimo.datalabglobal.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://emprestimo.datalabglobal.com/" rel="alternate" type="text/html"/>
   <id>tag:emprestimo.datalabglobal.com,2026:feed</id>
-  <updated>2026-11-25T00:00:00Z</updated>
+  <updated>2026-12-01T00:00:00Z</updated>
   <author><name>Datalab Global</name></author>
+  <entry>
+    <title>Taxas médias do Banco Central de novembro de 2026</title>
+    <link href="https://emprestimo.datalabglobal.com/taxas-de-referencia"/>
+    <id>tag:emprestimo.datalabglobal.com,2026:taxas-2026-11</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary type="text">Média das novas operações em novembro de 2026: crédito pessoal não consignado 120,01% ao ano; cheque especial 138,80% ao ano; cartão de crédito rotativo 452,44% ao ano.</summary>
+  </entry>
   <entry>
     <title>Atualização de 25/11/2026</title>
     <link href="https://emprestimo.datalabglobal.com/atualizacoes"/>
@@ -110,21 +117,21 @@
     <link href="https://emprestimo.datalabglobal.com/taxas-de-referencia"/>
     <id>tag:emprestimo.datalabglobal.com,2026:taxas-2026-10</id>
     <updated>2026-11-01T00:00:00Z</updated>
-    <summary type="text">Média das novas operações em outubro de 2026: crédito pessoal não consignado 113,76% ao ano; cheque especial 136,14% ao ano; cartão de crédito rotativo 445,99% ao ano.</summary>
+    <summary type="text">Média das novas operações em outubro de 2026: crédito pessoal não consignado 113,85% ao ano; cheque especial 136,52% ao ano; cartão de crédito rotativo 446,00% ao ano.</summary>
   </entry>
   <entry>
     <title>Taxas médias do Banco Central de setembro de 2026</title>
     <link href="https://emprestimo.datalabglobal.com/taxas-de-referencia"/>
     <id>tag:emprestimo.datalabglobal.com,2026:taxas-2026-09</id>
     <updated>2026-10-01T00:00:00Z</updated>
-    <summary type="text">Média das novas operações em setembro de 2026: crédito pessoal não consignado 110,94% ao ano; cheque especial 138,65% ao ano; cartão de crédito rotativo 451,57% ao ano.</summary>
+    <summary type="text">Média das novas operações em setembro de 2026: crédito pessoal não consignado 112,09% ao ano; cheque especial 138,58% ao ano; cartão de crédito rotativo 451,57% ao ano.</summary>
   </entry>
   <entry>
     <title>Taxas médias do Banco Central de agosto de 2026</title>
     <link href="https://emprestimo.datalabglobal.com/taxas-de-referencia"/>
     <id>tag:emprestimo.datalabglobal.com,2026:taxas-2026-08</id>
     <updated>2026-09-01T00:00:00Z</updated>
-    <summary type="text">Média das novas operações em agosto de 2026: crédito pessoal não consignado 110,37% ao ano; cheque especial 136,27% ao ano; cartão de crédito rotativo 444,89% ao ano.</summary>
+    <summary type="text">Média das novas operações em agosto de 2026: crédito pessoal não consignado 110,45% ao ano; cheque especial 136,33% ao ano; cartão de crédito rotativo 444,89% ao ano.</summary>
   </entry>
   <entry>
     <title>Taxas médias do Banco Central de julho de 2026</title>
@@ -139,12 +146,5 @@
     <id>tag:emprestimo.datalabglobal.com,2026:taxas-2026-06</id>
     <updated>2026-07-01T00:00:00Z</updated>
     <summary type="text">Média das novas operações em junho de 2026: crédito pessoal não consignado 112,17% ao ano; cheque especial 139,95% ao ano; cartão de crédito rotativo 447,39% ao ano.</summary>
-  </entry>
-  <entry>
-    <title>Taxas médias do Banco Central de maio de 2026</title>
-    <link href="https://emprestimo.datalabglobal.com/taxas-de-referencia"/>
-    <id>tag:emprestimo.datalabglobal.com,2026:taxas-2026-05</id>
-    <updated>2026-06-01T00:00:00Z</updated>
-    <summary type="text">Média das novas operações em maio de 2026: crédito pessoal não consignado 116,04% ao ano; cheque especial 137,25% ao ano; cartão de crédito rotativo 441,06% ao ano.</summary>
   </entry>
 </feed>

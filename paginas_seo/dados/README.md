@@ -30,7 +30,7 @@ Taxa média de juros das novas operações de crédito com recursos livres, pess
 - Arquivos: `taxas-referencia-bcb.csv`, `taxas-referencia-bcb.json`, `datapackage-taxas-referencia-bcb.json`
 - Contém informações do Banco Central do Brasil, disponibilizadas por ele sob a licença ODbL 1.0 (https://opendatacommons.org/licenses/odbl/1-0/). Esta base derivada também é licenciada sob ODbL 1.0: você pode copiar, distribuir e adaptar, citando a fonte e mantendo a mesma licença.
 - Como citar: Datalab Global (https://emprestimo.datalabglobal.com/dados-abertos).
-- Linhas: 69
+- Linhas: 72
 
 Colunas:
 

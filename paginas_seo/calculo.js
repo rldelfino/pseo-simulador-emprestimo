@@ -6,7 +6,7 @@
   var VALOR_MIN = 300;
   var VALOR_MAX = T.valor_max;
   // Taxas médias de juros do Banco Central (referência, não oferta): aa = ao ano, am = ao mês equivalente (juros compostos).
-  var REF = [{"aa": 113.76, "am": 6.5354, "chave": "pessoal-nao-consignado", "mes": "outubro de 2026", "nome": "Crédito pessoal não consignado"}, {"aa": 136.14, "am": 7.423, "chave": "cheque-especial", "mes": "outubro de 2026", "nome": "Cheque especial"}, {"aa": 445.99, "am": 15.1946, "chave": "cartao-rotativo", "mes": "outubro de 2026", "nome": "Cartão de crédito rotativo"}];
+  var REF = [{"aa": 120.01, "am": 6.7915, "chave": "pessoal-nao-consignado", "mes": "novembro de 2026", "nome": "Crédito pessoal não consignado"}, {"aa": 138.8, "am": 7.5234, "chave": "cheque-especial", "mes": "novembro de 2026", "nome": "Cheque especial"}, {"aa": 452.44, "am": 15.3074, "chave": "cartao-rotativo", "mes": "novembro de 2026", "nome": "Cartão de crédito rotativo"}];
 
   function simular(modo, valor, limite, parcelas) {
     var fator = T.fator_base + T.fator_por_parcela * parcelas;
