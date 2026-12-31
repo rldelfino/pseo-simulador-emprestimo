@@ -269,7 +269,7 @@ def test_nome_do_produto_correto_em_todo_o_site(site):
         assert "Pix no cartão" not in sem_faq, nome
     home = ler(site, "index.html")
     assert "<title>Empréstimo pessoal com crédito do cartão: parcela e IOF</title>" in home
-    assert "<h1>Empréstimo pessoal com <em>crédito do cartão</em></h1>" in home
+    assert "<h1>Simulador de empréstimo pessoal com <em>crédito do cartão</em></h1>" in home
     assert "limite do cartão" in home and "Já vi isso chamado de" in home
     assert conteudo.NOME in ler(site, "llms.txt") and conteudo.NOME in ler(site, "feed.xml")
 

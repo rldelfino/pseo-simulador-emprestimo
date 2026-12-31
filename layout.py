@@ -81,8 +81,8 @@ LAYOUT = """<!doctype html>
 """
 
 HOME_MAIN = """  <section class="hero">
-    <h1>Empréstimo pessoal com <em>crédito do cartão</em></h1>
-    <p>Use o limite do cartão de crédito como fonte do dinheiro: receba de <strong>R$ 300 a R$ 5.000</strong> por Pix e pague em <strong>2x a 12x</strong> na fatura. O custo aparece primeiro, antes de qualquer botão.</p>
+    <h1>Simulador de empréstimo pessoal com <em>crédito do cartão</em></h1>
+    <p>Receba de <strong>R$ 300 a R$ 5.000</strong> por Pix e pague em <strong>2x a 12x</strong> na fatura do cartão.</p>
     <div class="fine">Grátis · sem cadastro · estimativa, não proposta · atualizado em @@ATUALIZADO@@</div>
   </section>
 
@@ -170,25 +170,8 @@ HOME_MAIN = """  <section class="hero">
   </div>
   <p class="hint kpn">Juros e CET da Tabela 10 do parceiro, conferida toda semana. Estimativa, não é oferta. <a href="/custo-cet-iof">Veja a tabela completa</a>.</p>
 
-  <section class="band" id="o-que-e" aria-labelledby="t-oqe">
-    <div class="split">
-      <div class="split-t">
-        <div class="kicker">O que é</div>
-        <h2 id="t-oqe">Um empréstimo pessoal que usa o limite do cartão</h2>
-        <p class="lead">@@O_QUE_E@@</p>
-        <p class="hint"><a href="/como-funciona">Veja o passo a passo completo</a></p>
-      </div>
-      <div class="lista3">
-        <div class="li3"><span class="n" aria-hidden="true">1</span><div><h3>Você pede um valor</h3><ul><li>De R$ 300 a R$ 5.000, por Pix, em uma chave em seu nome</li><li>O Pix é só o jeito de o dinheiro chegar à sua conta</li></ul></div></div>
-        <div class="li3"><span class="n" aria-hidden="true">2</span><div><h3>O total vai para o limite do cartão</h3><ul><li>Valor, juros e IOF ficam comprometidos no limite</li><li>É por isso que existe o modo “Usar meu limite”</li></ul></div></div>
-        <div class="li3"><span class="n" aria-hidden="true">3</span><div><h3>Você paga na fatura</h3><ul><li>De 2 a 12 parcelas, junto com o resto da fatura</li><li>Como o limite é liberado conforme você paga é regra do emissor do cartão</li></ul></div></div>
-      </div>
-    </div>
-  </section>
-
   <section class="blk" id="prazos" aria-labelledby="t-prazos">
-    <div class="kicker">Prazo</div>
-    <h2 id="t-prazos">O custo quase não muda com o prazo</h2>
+    <h2 id="t-prazos">Parcela e custo por prazo</h2>
     <div class="split pzsplit">
       <div class="panel">
         <div class="kicker pzk">Quanto você paga a mais, em reais, por prazo</div>
@@ -210,9 +193,35 @@ HOME_MAIN = """  <section class="hero">
     </details>
   </section>
 
+  <p class="kicker det-t">Detalhes</p>
+  <details class="mais">
+    <summary><h2 id="t-oqe">Como funciona</h2></summary>
+  <section class="band" id="o-que-e" aria-labelledby="t-oqe">
+    <div class="split">
+      <div class="split-t">
+        <p class="lead">@@O_QUE_E@@</p>
+        <p class="hint"><a href="/como-funciona">Veja o passo a passo completo</a></p>
+      </div>
+      <div class="lista3">
+        <div class="li3"><span class="n" aria-hidden="true">1</span><div><h3>Você pede um valor</h3><ul><li>De R$ 300 a R$ 5.000, por Pix, em uma chave em seu nome</li><li>O Pix é só o jeito de o dinheiro chegar à sua conta</li></ul></div></div>
+        <div class="li3"><span class="n" aria-hidden="true">2</span><div><h3>O total vai para o limite do cartão</h3><ul><li>Valor, juros e IOF ficam comprometidos no limite</li><li>É por isso que existe o modo “Usar meu limite”</li></ul></div></div>
+        <div class="li3"><span class="n" aria-hidden="true">3</span><div><h3>Você paga na fatura</h3><ul><li>De 2 a 12 parcelas, junto com o resto da fatura</li><li>Como o limite é liberado conforme você paga é regra do emissor do cartão</li></ul></div></div>
+      </div>
+    </div>
+  </section>
+  </details>
+  <details class="mais">
+    <summary><h2 id="None">Custo total e quem oferece</h2></summary>
+  <section class="blk dois" aria-label="Custo e quem oferece">
+    <div class="card"><h3>Quanto custa, de verdade</h3>
+      <p>@@CUSTO_HOME@@ Se você consegue outra forma de crédito mais barata, ela costuma valer mais a pena. <a href="/custo-cet-iof">Veja a tabela completa</a>.</p></div>
+    <div class="card"><h3>Quem oferece</h3>
+      <p>A oferta é de um correspondente bancário parceiro. O contrato é uma Cédula de Crédito Bancário (CCB), e a aprovação depende de análise de crédito: não há garantia de aprovação nem de valor. <a href="/sobre">Saiba mais</a>.</p></div>
+  </section>
+  </details>
+  <details class="mais">
+    <summary><h2 id="t-mercado">Outras opções de crédito</h2></summary>
   <section class="blk" aria-labelledby="t-mercado">
-    <div class="kicker">Mercado</div>
-    <h2 id="t-mercado">E as outras opções de crédito?</h2>
     <p class="lead">@@COMPARA@@</p>
     <div id="referencia" class="panel refp" hidden aria-live="off">
       <div class="kicker">Juros ao mês, hoje</div>
@@ -222,33 +231,20 @@ HOME_MAIN = """  <section class="hero">
       <p class="hint"><a href="/taxas-de-referencia">Ver as taxas do Banco Central e a fonte</a></p>
     </div>
   </section>
-
-  <section class="blk dois" aria-label="Custo e quem oferece">
-    <div class="card"><h3>Quanto custa, de verdade</h3>
-      <p>@@CUSTO_HOME@@ Se você consegue outra forma de crédito mais barata, ela costuma valer mais a pena. <a href="/custo-cet-iof">Veja a tabela completa</a>.</p></div>
-    <div class="card"><h3>Quem oferece</h3>
-      <p>A oferta é de um correspondente bancário parceiro. O contrato é uma Cédula de Crédito Bancário (CCB), e a aprovação depende de análise de crédito: não há garantia de aprovação nem de valor. <a href="/sobre">Saiba mais</a>.</p></div>
-  </section>
+  </details>
 
   <section class="blk" aria-labelledby="t-guias">
-    <div class="kicker">Guias</div>
-    <h2 id="t-guias">Entenda antes de decidir</h2>
+    <h2 id="t-guias">Guias</h2>
     <div class="cols3">@@CARTOES@@</div>
   </section>
 
   <section class="blk split faqs" aria-labelledby="t-faq">
     <div class="split-t">
-      <div class="kicker">Dúvidas</div>
       <h2 id="t-faq">Perguntas frequentes</h2>
     </div>
     <div class="faq">@@FAQ@@</div>
   </section>
 
-  <aside class="fecho fechohome">
-    <p class="t">Compare o custo e só então peça a proposta.</p>
-    <p>A contratação é feita no ambiente de um parceiro (correspondente bancário) e depende de análise de crédito. Sem garantia de aprovação.</p>
-    <a class="btn" href="#simulador">Voltar ao simulador</a>
-  </aside>
 
   <div id="barra-resumo" class="barra-res" hidden>
     <button id="btn-resumo" type="button">

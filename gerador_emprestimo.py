@@ -322,7 +322,7 @@ def _cartoes_html():
     for pg in conteudo.PAGINAS:
         if not pg.get("menu"):
             continue
-        saida += '<a class="card" href="/' + pg["slug"] + '"><h3>' + pg["menu"] + "</h3>" + pg["desc"] + '<span class="go">Ler →</span></a>'
+        saida += '<a class="card" href="/' + pg["slug"] + '"><h3>' + pg["menu"] + "</h3>" + '<span class="go">Ler →</span></a>'
     return saida
 
 
