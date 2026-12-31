@@ -28,6 +28,10 @@ TOTAL = [0]
 UUID_TESTE = "UUID-DE-TESTE"
 
 
+# Os blocos 'Detalhes' da home vêm fechados; os testes abrem todos ao carregar.
+ABRIR_DETALHES = "addEventListener('DOMContentLoaded',()=>document.querySelectorAll('details.mais').forEach(d=>d.open=true))"
+
+
 def confere(nome, cond, detalhe=""):
     TOTAL[0] += 1
     print(("OK    " if cond else "FALHOU") + " " + nome + (" -> " + str(detalhe) if not cond or detalhe else ""))
@@ -146,6 +150,7 @@ def sem_rolagem_lateral(pg, tag):
 
 def nova_pagina(nav, largura, altura=900):
     ctx = nav.new_context(viewport={"width": largura, "height": altura}, device_scale_factor=1)
+    ctx.add_init_script(ABRIR_DETALHES)
     pg = ctx.new_page()
     erros = []
     pg.on("console", lambda m: erros.append(m.text) if m.type == "error" else None)
@@ -191,7 +196,7 @@ def rodar(nav, nome_nav, largura):
     sem_rolagem_lateral(pg, tag + "home: ")
     r = conferir_resultado(pg, tag + "inicial R$ 1.000 em 12x: ", "valor", 1000, 0, 12)
     confere(tag + "título da página", pg.title() == "Empréstimo pessoal com crédito do cartão: parcela e IOF", pg.title())
-    confere(tag + "h1 com o nome do produto", "Empréstimo pessoal com crédito do cartão" in pg.inner_text("h1"), pg.inner_text("h1"))
+    confere(tag + "h1 com o nome do produto", "Simulador de empréstimo pessoal com crédito do cartão" in pg.inner_text("h1"), pg.inner_text("h1"))
     confere(tag + "nota do limite", "comprometido no limite" in pg.inner_text("#nota-limite"), pg.inner_text("#nota-limite"))
     confere(tag + "preenchimento do slider (data-p)", pg.get_attribute("#range-parcelas", "data-p") == "100" and pg.get_attribute("#range-valor", "data-p") == "15")
     if not celular:
