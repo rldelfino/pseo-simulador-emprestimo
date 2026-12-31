@@ -404,20 +404,29 @@
       if (!ir) return;
       e.preventDefault();
       estado.modo = ir;
+      $('msg-valor').hidden = true;
       desenhar();
       $(ir === 'valor' ? 'btn-modo-valor' : 'btn-modo-limite').focus();
     });
-    $('range-valor').addEventListener('input', function (e) { definirCampo(Number(e.target.value)); interagiu(); desenhar(); });
+    $('range-valor').addEventListener('input', function (e) { $('msg-valor').hidden = true; definirCampo(Number(e.target.value)); interagiu(); desenhar(); });
     $('campo-valor').addEventListener('input', function (e) {
       // enquanto digita, só atualiza com valor dentro da faixa: "1", "15", "150" a caminho de 1500 não derrubam o resultado para o mínimo
       var v = lerNumero(e.target.value);
-      if (v >= limitesDoCampo()[0]) { definirCampo(v); interagiu(); desenhar(); }
+      var lim = limitesDoCampo();
+      if (v >= lim[0] && v <= lim[1]) $('msg-valor').hidden = true;
+      if (v >= lim[0]) { definirCampo(v); interagiu(); desenhar(); }
     });
     $('campo-valor').addEventListener('blur', function (e) {
       var v = lerNumero(e.target.value);
       if (v > 0) { definirCampo(v); interagiu(); }
       desenhar();
       e.target.value = BRL_NUM.format(valorCampo());  // mostra o valor já ajustado à faixa
+      // fora da faixa (ou vazio): diz o que foi feito, em vez de trocar o número em silêncio
+      var lim = limitesDoCampo(), msg = $('msg-valor');
+      if (v >= lim[0] && v <= lim[1]) return;
+      msg.hidden = false;
+      msg.textContent = v > 0 ? (estado.modo === 'valor' ? 'O empréstimo vai de ' : 'O limite informado vai de ') + P.brl(lim[0]) + ' a ' + P.brl(lim[1]) + '. Ajustamos para ' + P.brl(valorCampo()) + '.'
+        : 'Informe um valor. Mantivemos o anterior.';
     });
     $('campo-valor').addEventListener('keydown', function (e) { if (e.key === 'Enter') e.target.blur(); });
     $('range-parcelas').addEventListener('input', function (e) { estado.parcelas = Number(e.target.value); interagiu(); desenhar(); });

@@ -99,6 +99,7 @@ HOME_MAIN = """  <section class="hero">
           <div class="inp"><span class="pre">R$</span><input id="campo-valor" type="text" inputmode="decimal" autocomplete="off" value="@@D_VALOR@@" class="num"></div>
           <input id="range-valor" data-p="15" aria-labelledby="rotulo-valor" type="range" min="300" max="5000" step="50" value="@@D_VALOR_N@@">
           <div class="slabel"><span id="min-valor">R$ 300,00</span><span id="max-valor">R$ 5.000,00</span></div>
+          <div class="hint warn" id="msg-valor" hidden></div>
         </div>
         <div class="f">
           <label for="range-parcelas">Parcelas na fatura <span>de 2x a 12x</span></label>
